@@ -1,0 +1,1588 @@
+[
+  {
+    "name": "HQS-PROSECUTIONS DIRECTORATE",
+    "type": "HQS",
+    "data": {
+      "station": "HQS-PROSECUTIONS DIRECTORATE",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "ACD DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "GENDER DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "LAND CRIMES DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "GENERAL CASEWORK DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "APPEALS AND APPLICATIONS DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "HOMICIDE DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "PLEA BARGAIN UNIT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "CYBER-CRIME UNIT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "BUILDING CONTROL CRIMES DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      }
+    ]
+  },
+  {
+    "name": "HQS-INTERNATIONAL AFFAIRS DIRECTORATE",
+    "type": "HQS",
+    "data": {
+      "station": "HQS-INTERNATIONAL AFFAIRS DIRECTORATE",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "ICD",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "ANTI-TRAFFICKING DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "ASSET RECOVERY DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      }
+    ]
+  },
+  {
+    "name": "HQS-INSPECTIONS, QA, RESEARCH DEPT",
+    "type": "HQS",
+    "data": {
+      "station": "HQS-INSPECTIONS, QA, RESEARCH DEPT",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "INSPECTIONS DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "RESEARCH AND TRAINING DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      }
+    ]
+  },
+  {
+    "name": "HQS-MANAGEMENT AND SUPPORT SERVICES DIRECTORATE",
+    "type": "HQS",
+    "data": {
+      "station": "HQS-MANAGEMENT AND SUPPORT SERVICES DIRECTORATE",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "ENVIRONMENT AND WILD LIFE DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "DEPARTMENT OF FILED OPERATIONS",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "ICT DIVISION",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "FINANCE AND ADMINISTRATIONS",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "POLICY AND PLANNING DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "HUMAN RESOURCE DIV",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "ACCOUNTS DEPT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "INTERNAL AUDIT SECTION",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "PROCUREMENT UNIT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "ESTATES UNIT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      }
+    ]
+  },
+  {
+    "name": "MUBENDE REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MUBENDE REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "MUBENDE RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MITYANA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIBOGA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "BUSUNJU",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KYANKWANZI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KASANDA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      }
+    ]
+  },
+  {
+    "name": "MUKONO REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MUKONO REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "MUKONO RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "NAKIFUMA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NJERU",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "LUGAZI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAYUNGA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "NAKAWA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "NAKAWA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "LUZIRA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAJJANSI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NAKAWA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "MATUGGA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "ENTEBBE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      },
+      {
+        "station": "KASANGATI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAWEMPE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIRA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "SOROTI REGION",
+    "type": "REGION",
+    "data": {
+      "station": "SOROTI REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "AMURIA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "SOROTI RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KUMI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KABERAMAIDO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUKEDEA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NGORA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "SERERE",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KATAKWI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "TORORO REGION",
+    "type": "REGION",
+    "data": {
+      "station": "TORORO REGION",
+      "multi_printer": "NO",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "TORORO RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUSIA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MALABA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUTALEJA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "LUWEERO REGION",
+    "type": "REGION",
+    "data": {
+      "station": "LUWEERO REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "NAKASONGOLA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NAKASEKE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "WOBULENZI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "LUWERO RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "FORT PORTRAL REGION",
+    "type": "REGION",
+    "data": {
+      "station": "FORT PORTRAL REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "FORT PORTAL RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "KAMWENGE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUNDIBUGYO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KASESE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KYENJOJO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BWERA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUNYANGABU",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KYEGEGWA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "ARUA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "ARUA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "ADJUMANI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "ARUA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MOYO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "YUMBE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KOBOKO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "PAKWACH",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "TEREGO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MARACHA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MADI OKOLO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NEBBI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "PAIDHA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "GULU REGION",
+    "type": "REGION",
+    "data": {
+      "station": "GULU REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "GULU RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "KITUGUM",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NWOYA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "AMURU",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "PADER",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "PATONG",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "LAMWO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "AGAGO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "HOIMA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "HOIMA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "HOIMA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIBAALE",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIRYANDONGO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MASINDI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BULIISA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAGADI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "JINJA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "JINJA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "BUGIRI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "IGANGA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "JINJA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "KAMULI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MAYUGE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUYENDE",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NAMAYINGO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "KABALE REGION",
+    "type": "REGION",
+    "data": {
+      "station": "KABALE REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "KABALE RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KANUNGU",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KISORO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NYARUSHANJE",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "RUKUNGIRI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "KAMPALA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "KAMPALA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "BUGANDA ROAD",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      },
+      {
+        "station": "CITY HALL",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      },
+      {
+        "station": "LDC",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MAKINDYE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "MWANGA II",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "KARAMOJA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "KARAMOJA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "MOROTO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KOTIDO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NAKAPIRIPIRIT",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KARAMOJA RSA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAABONG",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "ABIM",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "LIRA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "LIRA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "AMOLATAR",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "APAC",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "LIRA RSA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "DOKOLO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "OYAM",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "OTUKE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "APALA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KOLE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KWANIA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "ALEBTONG",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "MASAKA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MASAKA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "MASAKA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      },
+      {
+        "station": "LYANTONDE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "RAKAI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "SEMBABULE",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KYOTERA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "MBALE REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MBALE REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "KAPCHORWA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MANAFWA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MBALE RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "PALLISA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUDUDA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "SIRONKO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUDAKA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUKWO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BULAMBULI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIBUKU",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "MBARARA REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MBARARA REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "YES",
+      "wlan": "YES",
+      "wifi": "YES"
+    },
+    "stations": [
+      {
+        "station": "BUSHENYI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "SHEEMA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "IBANDA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KIRIHURA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "NO"
+      },
+      {
+        "station": "ISINGIRO",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "MBARARA RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "YES",
+        "wifi": "YES"
+      },
+      {
+        "station": "MITOOMA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "YES",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NTUNGAMO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "RUBIRIZI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUHWEJU",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  },
+  {
+    "name": "MPIGI REGION",
+    "type": "REGION",
+    "data": {
+      "station": "MPIGI REGION",
+      "multi_printer": "YES",
+      "pc": "YES",
+      "lan": "NO",
+      "wlan": "NO",
+      "wifi": "NO"
+    },
+    "stations": [
+      {
+        "station": "MPIGI RSA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "WAKISO",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NSANGI",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "NANSANA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUTAMBALA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "BUWAMA",
+        "multi_printer": "NO",
+        "pc": "NO",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "GOMBA",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      },
+      {
+        "station": "KAKIRI",
+        "multi_printer": "YES",
+        "pc": "YES",
+        "lan": "NO",
+        "wlan": "NO",
+        "wifi": "NO"
+      }
+    ]
+  }
+]

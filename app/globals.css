@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #f9fafb;
+  --text-primary: #111827;
+  --circle-track: #e5e7eb;
+  --hqs-gradient: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #f5f3ff 100%);
+}
+
+.dark {
+  --bg-page: #0a0a0f;
+  --text-primary: #ffffff;
+  --circle-track: #1f2937;
+  --hqs-gradient: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
